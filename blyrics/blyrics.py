@@ -8,6 +8,8 @@ from web import Webpage
 from tool import Tool
 
 
+import utils.transport
+import utils.session
 class ResponseError(Exception):
     """Response error class"""
     pass
